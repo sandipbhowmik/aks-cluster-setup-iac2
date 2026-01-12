@@ -1,0 +1,5 @@
+rgname = "lab-rg"
+location = "eastus"
+service_principal_name = "lab-az-spn"
+keyvault_name = "lab-az-kv"
+SUB_ID = "3b8d3352-a17b-4b0a-8113-6d23ecf83993"
